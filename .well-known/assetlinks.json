@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.shadowzeropro_blip.twa",
+        "sha256_cert_fingerprints": ["94:E4:F2:F0:79:C9:E7:4F:AF:EA:BE:64:D2:06:DE:CC:21:1D:7E:27:19:5C:53:02:7A:D7:84:61:2A:7A:70:00"]
+      }
+    }]
